@@ -47,7 +47,7 @@ const Index = () => {
   return (
     <div id="top" className="min-h-screen">
       <Navigation />
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <section className="relative flex min-h-[640px] flex-col items-center justify-end overflow-hidden px-5 pb-10 pt-32 text-center sm:min-h-[680px] sm:px-6 sm:pt-36">
           <div className="absolute top-8 h-[300px] w-[min(360px,90vw)] overflow-hidden mix-blend-lighten sm:top-5 sm:h-[360px] sm:w-[min(420px,78vw)]">
             <div className="absolute inset-0 z-10 bg-gradient-to-b from-transparent via-transparent to-background" />

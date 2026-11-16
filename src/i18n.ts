@@ -7,7 +7,7 @@ export type SupportedLanguage = (typeof supportedLanguages)[number];
 const resources = {
   fr: {
     translation: {
-      navigation: { home: "Accueil", posts: "Articles", projects: "Projets", about: "À propos", language: "Langue", chooseLanguage: "Choisir la langue, actuelle : {{language}}", closeMenu: "Fermer le menu", openMenu: "Ouvrir le menu", theme: "Changer le thème", menu: "Ouvrir le menu" },
+      navigation: { home: "Accueil", posts: "Articles", projects: "Projets", about: "À propos", language: "Langue", chooseLanguage: "Choisir la langue, actuelle : {{language}}", closeMenu: "Fermer le menu", openMenu: "Ouvrir le menu", theme: "Changer le thème", menu: "Ouvrir le menu", pageAnnouncement: "Page : {{page}}" },
       common: { loading: "Chargement...", retry: "Veuillez réessayer plus tard.", code: "Code", demo: "Démo", learnMore: "En savoir plus" },
       footer: { pages: "Pages", resources: "Ressources", services: "Services", projects: "Projets", about: "À propos", blog: "Blog", sitemap: "Plan du site", contact: "Contact", startProject: "Démarrer un projet", backToTop: "Retour en haut", copyright: "© {{year}} Portfolio. Tous droits réservés." },
       projects: {
@@ -122,7 +122,7 @@ const resources = {
   },
   en: {
     translation: {
-      navigation: { home: "Home", posts: "Articles", projects: "Projects", about: "About", language: "Language", chooseLanguage: "Choose language, current: {{language}}", closeMenu: "Close menu", openMenu: "Open menu", theme: "Toggle theme", menu: "Open menu" },
+      navigation: { home: "Home", posts: "Articles", projects: "Projects", about: "About", language: "Language", chooseLanguage: "Choose language, current: {{language}}", closeMenu: "Close menu", openMenu: "Open menu", theme: "Toggle theme", menu: "Open menu", pageAnnouncement: "Page: {{page}}" },
       common: { loading: "Loading...", retry: "Please try again later.", code: "Code", demo: "Demo", learnMore: "Learn more" },
       footer: { pages: "Pages", resources: "Resources", services: "Services", projects: "Projects", about: "About", blog: "Blog", sitemap: "Sitemap", contact: "Contact", startProject: "Start a project", backToTop: "Back to top", copyright: "© {{year}} Portfolio. All rights reserved." },
       projects: {

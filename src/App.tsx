@@ -12,6 +12,7 @@ import PostDetail from "./pages/PostDetail";
 import ProjectDetail from "./pages/ProjectDetail";
 import RouteSeo from "@/components/RouteSeo";
 import SkipLink from "@/components/SkipLink";
+import PageAnnouncer from "@/components/PageAnnouncer";
 
 const queryClient = new QueryClient();
 
@@ -23,6 +24,7 @@ const App = () => (
       <BrowserRouter basename={import.meta.env.BASE_URL}>
         <SkipLink />
         <RouteSeo />
+        <PageAnnouncer />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/posts" element={<Posts />} />
