@@ -75,7 +75,7 @@ const Index = () => {
                 {t("home.viewJourney")} <ArrowUpRight size={16} aria-hidden="true" />
               </Link>
               <a
-                href={`${import.meta.env.BASE_URL}CV_PFE.pdf`}
+                href={`${import.meta.env.BASE_URL}CV_Rahmani_Ibrahim_PFE.pdf`}
                 download
                 className="inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-[2px] border border-primary/20 bg-primary/[.025] px-5 py-3 text-[11px] font-medium uppercase tracking-[.16em] text-primary transition hover:border-primary/50 hover:bg-primary/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:w-auto"
               >
